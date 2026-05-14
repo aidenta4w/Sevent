@@ -1,0 +1,274 @@
+/* SaveModal Styles */
+.save-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.save-modal {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 450px;
+}
+
+.save-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.save-modal-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #2d2c3c;
+}
+
+.save-modal-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #999;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.save-modal-close:hover {
+  background: #f0f0f0;
+  color: #2d2c3c;
+}
+
+.save-modal-body {
+  padding: 24px;
+}
+
+.save-modal-body > label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2d2c3c;
+  margin-bottom: 12px;
+}
+
+/* Select Dropdown */
+.save-folder-select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%232d2c3c' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+  box-sizing: border-box;
+  transition: all 0.2s;
+}
+
+.save-folder-select:hover {
+  border-color: #0088ff;
+}
+
+.save-folder-select:focus {
+  outline: none;
+  border-color: #0088ff;
+  box-shadow: 0 0 4px rgba(0, 136, 255, 0.2);
+}
+
+.save-folder-select:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.save-folder-select option {
+  padding: 8px 12px;
+}
+
+/* Input cho folder mới */
+.save-folder-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+  transition: all 0.2s;
+}
+
+.save-folder-input:focus {
+  outline: none;
+  border-color: #0088ff;
+  box-shadow: 0 0 4px rgba(0, 136, 255, 0.2);
+}
+
+/* Nút tạo folder mới */
+.save-create-new-btn {
+  width: 100%;
+  padding: 10px 12px;
+  background: #f5f5f5;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #0088ff;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.save-create-new-btn:hover {
+  background: #efefef;
+  border-color: #0088ff;
+}
+
+.save-create-new-btn:active {
+  background: #e5e5e5;
+}
+
+/* Actions cho folder mới */
+.save-new-folder-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.save-new-folder-confirm,
+.save-new-folder-cancel {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.save-new-folder-confirm {
+  background: #0088ff;
+  color: white;
+}
+
+.save-new-folder-confirm:hover {
+  background: #0077dd;
+}
+
+.save-new-folder-cancel {
+  background: #f0f0f0;
+  color: #2d2c3c;
+  border: 1px solid #d9d9d9;
+}
+
+.save-new-folder-cancel:hover {
+  background: #e5e5e5;
+}
+
+/* Error & Success Messages */
+.save-error {
+  background: #fee;
+  color: #d9534f;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin: 0 24px 12px;
+  border-left: 4px solid #d9534f;
+}
+
+.save-success {
+  background: #efe;
+  color: #5cb85c;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin: 0 24px 12px;
+  border-left: 4px solid #5cb85c;
+}
+
+/* Modal Footer */
+.save-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.save-cancel-btn,
+.save-confirm-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.save-cancel-btn {
+  background: #f0f0f0;
+  color: #2d2c3c;
+}
+
+.save-cancel-btn:hover {
+  background: #e0e0e0;
+}
+
+.save-confirm-btn {
+  background: #0088ff;
+  color: white;
+}
+
+.save-confirm-btn:hover:not(:disabled) {
+  background: #0077dd;
+}
+
+.save-confirm-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .save-modal {
+    max-width: 90%;
+  }
+
+  .save-modal-footer {
+    flex-direction: column;
+  }
+
+  .save-cancel-btn,
+  .save-confirm-btn {
+    width: 100%;
+  }
+
+  .save-new-folder-actions {
+    flex-direction: column;
+  }
+
+  .save-new-folder-confirm,
+  .save-new-folder-cancel {
+    width: 100%;
+  }
+}

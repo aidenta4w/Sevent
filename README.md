@@ -85,12 +85,6 @@ Reminder Marked as Sent
 
 # 🔗 Resources
 
-## Frontend Repository
-[FE_Sevent Repository](https://github.com/anhdangtr/FE_Sevent)
-
-## Backend Repository
-[BE_Sevent Repository](https://github.com/anhdangtr/BE_Sevent)
-
 ## Live Website
 [Sevent Website](https://seventwebsite.vercel.app)
 
@@ -98,7 +92,7 @@ Reminder Marked as Sent
 [Swagger API Docs](https://seventwebsite.onrender.com/api-docs/)
 
 ## SLide presentattion
-[SLide] (https://drive.google.com/file/d/1P6yJkv2Z1HEWrGsjfCjYrGsJ-sicZ-mP/view?usp=drive_link)
+[Slide](https://drive.google.com/file/d/1P6yJkv2Z1HEWrGsjfCjYrGsJ-sicZ-mP/view?usp=drive_link)
 
 ---
 
